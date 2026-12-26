@@ -9,7 +9,7 @@
 
 typedef struct Info {
     /////////////////////
-    char status;                  // 'O' (occupied) or 'F' (free)
+    char status;                  // 'O' (occupied) or 'L' (free)
     int start_block;              // Starting block number
     int end_block;                // Ending block number
     /////////////////////

@@ -6,12 +6,12 @@ int main()
     Binary_tree *root = NULL;
 
     // Definindo alguns nós para inserir
-    Info_bin info1 = {"apple", 1};
-    Info_bin info2 = {"banana", 2};
-    Info_bin info3 = {"cherry", 3};
-    Info_bin info4 = {"date", 4};
-    Info_bin info5 = {"fig", 5};
-    Info_bin info6 = {"ababa", 1};
+    Info_bin info1 = {"apple", create_list(1)};
+    Info_bin info2 = {"banana", create_list(2)};
+    Info_bin info3 = {"cherry", create_list(3)};
+    Info_bin info4 = {"date", create_list(4)};
+    Info_bin info5 = {"fig", create_list(5)};
+    Info_bin info6 = {"ababa", create_list(1)};
 
 
     // Inserindo os nós na árvore binária

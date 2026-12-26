@@ -13,7 +13,7 @@
 #define ENG_TOKEN  ":"
 #define BR_TOKEN   ","
 #define END_TOKEN  ";"
-#define PARSER_PATH "/home/alef/programas/VOCAB/src/parser/vocabulary.txt"
+#define PARSER_PATH "parser/vocabulary.txt" // relativo a src/
 
 FILE *_open_file_rb(const char *file_name, const char *type);
 

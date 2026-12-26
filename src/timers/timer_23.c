@@ -71,7 +71,7 @@ int main()
     }
 
     
-    double media;
+    double media = 0;
 
     for (int i = 0; i < 30; i++) 
     {

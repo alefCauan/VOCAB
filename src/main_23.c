@@ -2,7 +2,7 @@
 
 int main() 
 {
-    Zwei_drei_tree *root; 
+    Zwei_drei_tree *root = NULL;
     scan_file_line(&root);
 
 

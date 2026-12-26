@@ -2,7 +2,7 @@
 
 int main() 
 {
-    Red_black_tree *root; // Inicialização da árvore 2-3
+    Red_black_tree *root = NULL; // Inicialização da árvore rubro-negra
     scan_file_line_rb(&root);
 
     int option;

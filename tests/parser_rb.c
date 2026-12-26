@@ -14,7 +14,7 @@ int main()
     Info_rb info;
     strcpy(info.br_word, "inseto");
     Info_bin bin = {
-        .unit = 2
+        .units = create_list(2)
     };
     strcpy(bin.eng_word, "Bug");
 

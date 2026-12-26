@@ -6,7 +6,7 @@ int main() {
     Binary_tree *root = NULL;
 
     Info_bin words[] = {
-        {"house", 1}, {"car", 2}, {"tree", 3}, {"dog", 1}, {"apple", 2}, {"zebra", 3}, {"cat", 1}
+        {"house", create_list(1)}, {"car", create_list(2)}, {"tree", create_list(3)}, {"dog", create_list(1)}, {"apple", create_list(2)}, {"zebra", create_list(3)}, {"cat", create_list(1)}
     };
 
     for (int i = 0; i < 7; i++) {
@@ -22,21 +22,21 @@ int main() {
 
     // Caso 1: Remoção de um nó sem filhos
     printf("Removendo 'dog' (nó sem filhos):\n");
-    Info_bin target1 = {"dog", 1};
+    Info_bin target1 = {"dog", create_list(1)};
     remove_eng_word_bin(&root, words[3]);
     print_binary_tree(root, 0);
     printf("\n");
 
     // Caso 2: Remoção de um nó com um filho
     printf("Removendo 'cat' (nó com um filho):\n");
-    Info_bin target2 = {"cat", 1};
+    Info_bin target2 = {"cat", create_list(1)};
     remove_eng_word_bin(&root, words[6]);
     print_binary_tree(root, 0);
     printf("\n");
 
     // Caso 3: Remoção de um nó com dois filhos
     printf("Removendo 'house' (nó com dois filhos):\n");
-    Info_bin target3 = {"house", 1};
+    Info_bin target3 = {"house", create_list(1)};
     remove_eng_word_bin(&root, target3);
     print_binary_tree(root, 0);
     printf("\n");

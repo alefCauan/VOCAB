@@ -4,7 +4,11 @@
 // Função auxiliar para criar Info com uma palavra
 Info create_info(const char* word) {
     Info info;
+    Info_bin bin = { .units = create_list(1) };
+    strcpy(bin.eng_word, word);
     strcpy(info.br_word, word);
+    info.eng_words = allocate_binary(bin);
+    info.unit = 1;
     return info;
 }
 
@@ -99,8 +103,7 @@ int main() {
     printf("\n2. Testando buscas...\n");
     for (int i = 0; i < n_words; i++) {
         Info info = create_info(words[i]);
-        int a;
-        assert(search_23_tree(root, info.br_word, &a) && "Busca falhou para palavra existente!");
+        assert(search_23_tree(root, info.br_word) && "Busca falhou para palavra existente!");
         printf("Encontrado: %s\n", words[i]);
     }
 
@@ -135,8 +138,7 @@ int main() {
     printf("\n4. Testando remoção em massa...\n");
     for (int i = n_words - 1; i >= 0; i--) {
         Info info = create_info(words[i]);
-        int info1;
-        if (search_23_tree(root, info.br_word, &info1)) {  // só remove se existir
+        if (search_23_tree(root, info.br_word)) {  // só remove se existir
             printf("\nRemovendo: %s\n", words[i]);
             remove_23(&root, info.br_word);
             print_tree(root, 0);

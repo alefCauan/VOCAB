@@ -12,7 +12,7 @@ Info_rb create_info_rb(const char *br_word, int unit, const char *translations[]
     for (int i = 0; i < num_translations; i++) {
         Info_bin bin_info;
         strncpy(bin_info.eng_word, translations[i], sizeof(bin_info.eng_word));
-        bin_info.unit = unit;
+        bin_info.units = create_list(unit);
 
         Binary_tree *new_node = allocate_binary(bin_info);
         insert_bin(&(info.eng_words), new_node);  // Insere tradução na árvore binária
